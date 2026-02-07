@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Greenden</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-green-100 p-3 flex justify-between items-center shadow-xl sticky top-0 z-10">
+        <h1 class="text-2xl text-green-900 font-bold">Greenden</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" id="menu-icon" class="w-6 h-6 cursor-pointer md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <ul class="hidden md:flex gap-5 text-gray-600">
+            <li><a class="hover:underline hover:text-black" href="index.html">Home</a></li>
+            <li><a class="hover:underline hover:text-black" href="product.html">Products</a></li>
+            <li><a class="hover:underline hover:text-black font-bold text-green-700" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="sidenav" class="bg-green-100 fixed top-0 z-20 transition-all duration-300" style="right: -50%; height: 100vh; width: 50%; padding: 20px;">
+        <div class="text-right p-5">
+            <p id="close-nav" class="inline cursor-pointer font-bold">X</p>
+        </div>
+        <ul class="flex flex-col gap-5 text-gray-600 text-lg items-center">
+            <li><a class="hover:underline hover:text-black" href="index.html">Home</a></li>
+            <li><a class="hover:underline hover:text-black" href="product.html">Products</a></li>
+            <li><a class="hover:underline hover:text-black font-bold text-green-700" href="contact.html">Contact</a></li>
+        </ul>
+    </section>
+
+    <section class="flex flex-col md:flex-row p-10 gap-10">
+        <div class="md:w-1/2">
+            <h1 class="text-4xl font-bold text-green-900 mb-5">Get in touch</h1>
+            <p class="mb-5 text-gray-600">Have questions about our plants? Our team is here to help you create your green space.</p>
+            
+            <form class="flex flex-col gap-4">
+                <input type="text" placeholder="Your Name" class="border border-black p-2 rounded focus:ring-2 focus:ring-green-400">
+                <input type="email" placeholder="Your Email" class="border border-black p-2 rounded focus:ring-2 focus:ring-green-400">
+                <textarea placeholder="Your Message" rows="5" class="border border-black p-2 rounded focus:ring-2 focus:ring-green-400"></textarea>
+                <button class="bg-black text-white p-3 rounded hover:bg-green-700 transition">Send Message</button>
+            </form>
+        </div>
+
+        <div class="md:w-1/2 bg-green-900 text-white p-10 rounded-lg shadow-2xl">
+            <h2 class="text-2xl font-bold mb-5">Contact Information</h2>
+            <div class="space-y-4">
+                <p>📍 123 Green Street, Flora City</p>
+                <p>📞 +1 234 567 890</p>
+                <p>✉️ support@greenden.com</p>
+            </div>
+            <div class="mt-10">
+                <h3 class="font-bold mb-2">Opening Hours</h3>
+                <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                <p>Sat - Sun: 10:00 AM - 4:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="contact.js"></script>
+</body>
+</html>

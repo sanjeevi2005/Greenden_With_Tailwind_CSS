@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Greenden</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-green-100 p-3 flex justify-between items-center shadow-xl sticky top-0 z-10">
+        <h1 class="text-2xl text-green-900 font-bold">Greenden</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" id="menu-icon" class="w-6 h-6 cursor-pointer md:hidden">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <ul class="hidden md:flex gap-5 text-gray-600">
+            <li><a class="hover:underline hover:text-black" href="index.html">Home</a></li>
+            <li><a class="hover:underline hover:text-black font-bold text-green-700" href="product.html">Products</a></li>
+            <li><a class="hover:underline hover:text-black" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="sidenav" class="bg-green-100 fixed top-0 z-20 transition-all duration-300" style="right: -50%; height: 100vh; width: 50%; padding: 20px;">
+        <div class="text-right p-5">
+            <p id="close-nav" class="inline cursor-pointer font-bold">X</p>
+        </div>
+        <ul class="flex flex-col gap-5 text-gray-600 text-lg items-center">
+            <li><a class="hover:underline hover:text-black" href="index.html">Home</a></li>
+            <li><a class="hover:underline hover:text-black font-bold text-green-700" href="product.html">Products</a></li>
+            <li><a class="hover:underline hover:text-black" href="contact.html">Contact</a></li>
+        </ul>
+    </section>
+
+    <section class="p-10 text-center">
+        <h1 class="text-3xl font-bold mb-5">Our Collection</h1>
+        <input type="text" placeholder="Search for plants..." class="border-2 border-green-200 p-2 w-full md:w-1/2 rounded focus:outline-none focus:border-green-500">
+    </section>
+
+    <section class="p-10 grid grid-cols-2 md:grid-cols-4 gap-10">
+        <div class="text-center group">
+            <img src="./images/header flower plot.jpg" class="rounded-lg shadow-md group-hover:scale-105 transition duration-300" alt="Plant">
+            <h2 class="mt-3 font-semibold">Snake Plant</h2>
+            <p class="text-gray-500">$15.00</p>
+        </div>
+        <div class="text-center group">
+            <img src="./images/header flower plot.jpg" class="rounded-lg shadow-md group-hover:scale-105 transition duration-300" alt="Plant">
+            <h2 class="mt-3 font-semibold">Aloe Vera</h2>
+            <p class="text-gray-500">$12.00</p>
+        </div>
+        <div class="text-center group">
+            <img src="./images/header flower plot.jpg" class="rounded-lg shadow-md group-hover:scale-105 transition duration-300" alt="Plant">
+            <h2 class="mt-3 font-semibold">Fiddle Leaf Fig</h2>
+            <p class="text-gray-500">$25.00</p>
+        </div>
+        <div class="text-center group">
+            <img src="./images/header flower plot.jpg" class="rounded-lg shadow-md group-hover:scale-105 transition duration-300" alt="Plant">
+            <h2 class="mt-3 font-semibold">Succulent Trio</h2>
+            <p class="text-gray-500">$18.00</p>
+        </div>
+    </section>
+
+    <footer class="bg-green-100 p-10 text-center mt-10">
+        <p>&copy; 2024 Greenden. All rights reserved.</p>
+    </footer>
+
+    <script src="product.js"></script>
+</body>
+</html>
